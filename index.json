@@ -4,268 +4,268 @@
   "minProgram": "0.5.0",
   "files": {
     "catalog/categories.json": {
-      "sha256": "45e76f11d5edbf7c51d16605685824203c0f26fd25c5370b06079a03ce11cc79",
-      "bytes": 3951
+      "sha256": "465580146667b33ddf1d9c1420589cb4c88db0c5d5807c46d285548d47138f37",
+      "bytes": 3712
     },
     "catalog/letters.json": {
-      "sha256": "6cd42d37b56c450026730d815cf943ecc48ef6750f63b6812dd90271fdf1b381",
-      "bytes": 653987
+      "sha256": "056d5b18f3d78c30b4b5736540a2c5ee521636e9d69300cc63d4a3358aea2ad2",
+      "bytes": 620247
     },
     "catalog/logos.json": {
-      "sha256": "d0a3022096ee040c65ce7363b8873af447e79a856ac547f022cf9792244aafbb",
-      "bytes": 79415
+      "sha256": "38fb56a4d09e88366ebd3f21c89943f6d4cc137bb3a4513fcc60438adc88d7f2",
+      "bytes": 76599
     },
     "catalog/shapes.json": {
-      "sha256": "9db625da63cb6665ed4cea26b1f7f67754b246a655ee11b7a4b9847c7839e740",
-      "bytes": 423875
+      "sha256": "fdca620c33002e704b415667b6d1edc8b2284dcf6f871efbe8e87580541e923d",
+      "bytes": 408009
     },
     "compat.json": {
-      "sha256": "91e8b38abe02da416f3c9840137e80cf961cb1ab05e4ddcc684390ee4cf244ad",
-      "bytes": 179192
+      "sha256": "9f5900fb53a65cf0044b2170907be6d8b725fbaefaeceec0a5c96271a7afdb3c",
+      "bytes": 166226
     },
     "fonts/black-han-sans/font.json": {
-      "sha256": "1714876a4cf37b3ff6f86ff2e358e5490ef37e04267896f939792c0daa004195",
-      "bytes": 517
+      "sha256": "1fce5776beabadf0c3e52aa6fb71b1e58a7f1625eadbed94946945552638d8cf",
+      "bytes": 502
     },
     "fonts/chiron-go-round-tc/font.json": {
-      "sha256": "c23346cd9979f83653495b4ebbcf07de347d00fd8123f4d2354135761e92e92e",
-      "bytes": 576
+      "sha256": "b85aab75ae0fcb35454dad6c43c97ddc27817c15ce22d04d139f55a2bc2d4843",
+      "bytes": 561
     },
     "fonts/chiron-hei-hk/font.json": {
-      "sha256": "07b649bec49de7ac1aa1732d0655d397eae99e2bab3d2d21d986886a5c0da2d4",
-      "bytes": 768
+      "sha256": "41d53b34aa093e8c99a7bdaed015547b313d353a1740e431c9e0a42f8682868c",
+      "bytes": 749
     },
     "fonts/exo-2/font.json": {
-      "sha256": "ca801ea3bfb808b0d1fbf345d80fdc521f1d2b6ddfbc96f817f5b18370b3fb39",
-      "bytes": 693
+      "sha256": "6de1aa5b27782071794b9a83c2e3690fb4a57bd25fb4b8ceacd9e42cc474d25a",
+      "bytes": 673
     },
     "fonts/gowun-dodum/font.json": {
-      "sha256": "88e4b0a5c33af13f03dd673ba576acbc6b234a69c4d56a83dcaa65f448c434f7",
-      "bytes": 504
+      "sha256": "cc2e7d8fa1dce4505a24a504ca1f49fd00327bc826997ecf997eed08b47ec10f",
+      "bytes": 489
     },
     "fonts/huninn/font.json": {
-      "sha256": "b953c11e7df403e4938cfdec189ac11990da101a0bf0d17918ec3e67e9639bff",
-      "bytes": 545
-    },
-    "fonts/lxgw-wenkai-tc/font.json": {
-      "sha256": "339bd9c032a04aac1de00d7207620c74633ae121bc4b1a73ebaaac3ac26b82cb",
-      "bytes": 582
-    },
-    "fonts/lxgw-wenkai/font.json": {
-      "sha256": "bf6ef0cbf8650e478109d78f5703499696fe823e629564f65638c783e8bbd046",
-      "bytes": 519
-    },
-    "fonts/m-plus-rounded-1c/font.json": {
-      "sha256": "247570934501a03039e578f79e2086347fe0d59168842cf67985877f96f1aa8a",
-      "bytes": 550
-    },
-    "fonts/ma-shan-zheng/font.json": {
-      "sha256": "d67701e2605b68d4c634b3d4e36157a43e2b109d57d83705fa62b0ba4b77db99",
-      "bytes": 541
-    },
-    "fonts/nanum-brush-script/font.json": {
-      "sha256": "612be72d1374fabbd33e4ce6298a88dc57c9abb66ab8f31493263bde8568733f",
-      "bytes": 542
-    },
-    "fonts/nanum-myeongjo/font.json": {
-      "sha256": "9f2ccdbb560d71f1328a39446b9237887f8b25fbcfd783e863f0ba6a56848bb8",
-      "bytes": 528
-    },
-    "fonts/noto-sans-jp/font.json": {
-      "sha256": "b9da4283b1083215eb6bab13cf3d62036f886b3ee3768f1b6ca6f3eaaf7e98e0",
-      "bytes": 505
-    },
-    "fonts/noto-sans-kr/font.json": {
-      "sha256": "0df60e506bbeebd61855f5c527f4137f1da30aeb5c09b1637f49e759f1c89960",
-      "bytes": 503
-    },
-    "fonts/noto-sans-sc/font.json": {
-      "sha256": "6a20253250269bec8a8d74380c64a150cb08171c64f39f973153ffca88485d60",
-      "bytes": 534
-    },
-    "fonts/noto-sans-tc/font.json": {
-      "sha256": "1cfa46f3b9f106a83cb30ba1658fe22c21531f6489b9a355cd5b63b27355b5e1",
-      "bytes": 535
-    },
-    "fonts/noto-sans/font.json": {
-      "sha256": "c3609f46105f8d3f57df7461e338658258aa02f2046718d39cbbc25758e61198",
-      "bytes": 728
-    },
-    "fonts/noto-serif-jp/font.json": {
-      "sha256": "a3457040c366ca6dd4dfd4ad65314b24df724d53191592a4c7c373086dd47992",
-      "bytes": 512
-    },
-    "fonts/noto-serif-kr/font.json": {
-      "sha256": "21c9e8eb94a8c76719c141fdf489c8a700586c4208bbec5c6715e8d550d4b5cd",
-      "bytes": 510
-    },
-    "fonts/noto-serif-sc/font.json": {
-      "sha256": "3bb9b197a3c3c9db77b098788667db29fb01d7f617f366edb5cd87f683e8bfc5",
-      "bytes": 541
-    },
-    "fonts/noto-serif-tc/font.json": {
-      "sha256": "d39d4bfa0e345a966183a9e767f9980bef1e2e6570c10b827432c14643233e6d",
-      "bytes": 542
-    },
-    "fonts/noto-serif/font.json": {
-      "sha256": "e31b9d037cdfdaedcd2d18cec964b533b63256311dcb0ea5f9cc5bc870648a82",
-      "bytes": 736
-    },
-    "fonts/orbitron/font.json": {
-      "sha256": "356668591f959001c5a938d7caf24c128f859634d871dc5ca0b53b690a60e5cc",
-      "bytes": 601
-    },
-    "fonts/packages.json": {
-      "sha256": "280fe77a31a002f35dd33c604f8c3d9633dfb10457569df94699c2aae9f623b2",
-      "bytes": 8292
-    },
-    "fonts/racing-sans-one/font.json": {
-      "sha256": "af1f227fb54b3933dd59c1b7d902cc5e95278094a05e1f7e1032dedebd217541",
-      "bytes": 631
-    },
-    "fonts/roboto-condensed/font.json": {
-      "sha256": "8b1e63061e6b46e831323c706bb5ab742c34496450c69797fd80d7d1ffd0f820",
-      "bytes": 774
-    },
-    "fonts/roboto-slab/font.json": {
-      "sha256": "c37baff460eb64f7511d1d8ca375f1af8e41a1d72689e7e7b7e17831f503cd4a",
+      "sha256": "5b19e95fd22e94bdf9942c3f937ef8630b6a9bbf83cfde34f1295c691f84e904",
       "bytes": 530
     },
-    "fonts/russo-one/font.json": {
-      "sha256": "7a93bf9ec3fbdd6e03dcff45c20ea1bf3b7eda152a596806e89f9e24c4d08bd5",
-      "bytes": 513
+    "fonts/lxgw-wenkai-tc/font.json": {
+      "sha256": "bc963cf5fe4f569b1f5a9fd94e33c0f51325fff52d32ed78fd30841050066b15",
+      "bytes": 567
     },
-    "fonts/shippori-mincho/font.json": {
-      "sha256": "346a9d7694cfbf0303361a1311c24de51d716e24313932edc42ca7d4f34532f5",
+    "fonts/lxgw-wenkai/font.json": {
+      "sha256": "1b0028dfccd15f69a29cf08d6d1bebad5909aa66b129d9224743505b818cd311",
+      "bytes": 504
+    },
+    "fonts/m-plus-rounded-1c/font.json": {
+      "sha256": "ea9aacf84abf5de2ec54bc845d889198ad853e1f61c076d232fb59edf6dca5d3",
+      "bytes": 535
+    },
+    "fonts/ma-shan-zheng/font.json": {
+      "sha256": "7097450f27bd60d12c2d8fc29fffedd9f291e989dc23018f7f07b0916372b556",
+      "bytes": 526
+    },
+    "fonts/nanum-brush-script/font.json": {
+      "sha256": "726a0f49a3aeed9960e7321b198ee85185b176bea58d4e5071157e4f53beeb49",
       "bytes": 527
     },
+    "fonts/nanum-myeongjo/font.json": {
+      "sha256": "224011d2fee7d116143a9ece3d1b244d488472ef262a29f3ea7705763fbc4a24",
+      "bytes": 513
+    },
+    "fonts/noto-sans-jp/font.json": {
+      "sha256": "b369478474a759884305a26e22de249796a7afc1cd0d575a06e740527d96bdf4",
+      "bytes": 490
+    },
+    "fonts/noto-sans-kr/font.json": {
+      "sha256": "362a82bc37374b8f4924ee82db99ad24d52a62fe69f758d6a282d01daa577f5c",
+      "bytes": 488
+    },
+    "fonts/noto-sans-sc/font.json": {
+      "sha256": "8181bda2a7a7f3ab5d9515dfcaf2dbdcb034429baf1e3af81ecebf137cb2fabf",
+      "bytes": 519
+    },
+    "fonts/noto-sans-tc/font.json": {
+      "sha256": "c6eedf9bcd8af9e581f33fd9ce743ea8afef42e4c5fbbc3e711b0719157e5a90",
+      "bytes": 520
+    },
+    "fonts/noto-sans/font.json": {
+      "sha256": "dcf7fae6efcf5d32becfe8e899e2777c5f9918cb1ae35daea9a502cd1885e8fc",
+      "bytes": 708
+    },
+    "fonts/noto-serif-jp/font.json": {
+      "sha256": "27de3dde7297362f10a021ff024506eabb6d3c958061aeafaf273d3c6efd1c24",
+      "bytes": 497
+    },
+    "fonts/noto-serif-kr/font.json": {
+      "sha256": "5864449342d3bf2d6ac047ecac78ded551ad75082c1a90d8d347e768d521c601",
+      "bytes": 495
+    },
+    "fonts/noto-serif-sc/font.json": {
+      "sha256": "1ed5ce6aa3a3e7e54c9a89efa583a9c6ca72a373a99d02451aced724d00cdf7e",
+      "bytes": 526
+    },
+    "fonts/noto-serif-tc/font.json": {
+      "sha256": "d5bd86aad39b7e907cf9a878a02f375d2d578b01ea1ed5d206ee54fdac7094c5",
+      "bytes": 527
+    },
+    "fonts/noto-serif/font.json": {
+      "sha256": "fe3a61940e74cdf1a609984911ded88e6930b16fa32ee4942b02f9e48238aab0",
+      "bytes": 716
+    },
+    "fonts/orbitron/font.json": {
+      "sha256": "66278e26a4f2d7e92ec10c8f9f9cd7303619ef9feae786655fb6a96ae57db982",
+      "bytes": 585
+    },
+    "fonts/packages.json": {
+      "sha256": "8acc16e7d568396e5bb73cac97f65b84889bad366cee81ea3b204e853958ec33",
+      "bytes": 8028
+    },
+    "fonts/racing-sans-one/font.json": {
+      "sha256": "69c3023a664729ed4fc3b407b7da50766385d2296a4995df114c12e09dc5a76d",
+      "bytes": 615
+    },
+    "fonts/roboto-condensed/font.json": {
+      "sha256": "0ac1244ce9806b2a20d3051e5d80a7f25a9aa147386bc73972908e9c741e4870",
+      "bytes": 754
+    },
+    "fonts/roboto-slab/font.json": {
+      "sha256": "b716326444160a230a0258746716c1a07c1fa665ac549df848cebdf75b3bb6af",
+      "bytes": 514
+    },
+    "fonts/russo-one/font.json": {
+      "sha256": "c26ca03e860c6b8025d296eed443dcfe4093121e8960f526283d5ece87843ef5",
+      "bytes": 497
+    },
+    "fonts/shippori-mincho/font.json": {
+      "sha256": "4c0b08df751a0052b52836cc57ebdd0d0ca59d1e50bfe4249abce010f61ce2da",
+      "bytes": 512
+    },
     "fonts/smiley-sans/font.json": {
-      "sha256": "af47562fd07c400f9f9502723b23a83be2a8160b99a1840180f33685b5f16c69",
-      "bytes": 607
+      "sha256": "57a711e6832d2c2789912349598baaa1ebf4de457836aecc12709f79f1d8b50c",
+      "bytes": 591
     },
     "fonts/yusei-magic/font.json": {
-      "sha256": "1e2986e79af309391f4e4b208ce0e72f5af50d58eaa7bcbd50d9ffc74aac40ca",
-      "bytes": 508
+      "sha256": "f49a5bd88315992052541483c7ae6ed41eecc41462e67db6ee78d52e0b2ec20a",
+      "bytes": 493
     },
     "fonts/zcool-qingke-huangyou/font.json": {
-      "sha256": "3d129aece6a535d139c82126298ca389c17234caccf311796a4ad8096905b671",
-      "bytes": 582
+      "sha256": "1ebe706014e0617264d3719bca7ca729fd6eab19f2e092b73d73649b5f5cac24",
+      "bytes": 567
     },
     "fonts/zen-kaku-gothic-new/font.json": {
-      "sha256": "ed6085acd912e1ff6df03030eff52532d2384030c6e402830dc89511cb46b19a",
-      "bytes": 553
+      "sha256": "1e7ff1b26b3759faf426cfad4a624fba40aa8e264cd395f15f91a0843840e13a",
+      "bytes": 538
     },
     "games/fh3/game.json": {
-      "sha256": "8ed0df044ba690175fcde6155582df8295503bb996df7827049093912067f6f6",
-      "bytes": 170146
+      "sha256": "b039ee5939c9e1a027587bbfe2ea67c4076f4e04ba18dc379cb1d75c627a6498",
+      "bytes": 160420
     },
     "games/fh4/game.json": {
-      "sha256": "435129c837d30b3b67a273d6015d24f260178f8adfe7e915dc42a4067971aa5d",
-      "bytes": 172522
+      "sha256": "5754f3995c5b367e1045bac7731bf84d397f6f76db36c31f7a938a9296c58888",
+      "bytes": 162620
     },
     "games/fh5/game.json": {
-      "sha256": "75ef2a4a187052d38b0636083d1c518bc440b5baaa608801800a189c6f6b7f1f",
-      "bytes": 175306
+      "sha256": "cc82a2dea07e719bb56acc3b6b6dc24b0b764f0117cb0c03986b02677c0e3e01",
+      "bytes": 165200
     },
     "games/fh6/game.json": {
-      "sha256": "4208e434247bde5d05906bd5c587a9ce635df50eb9a94201fb5b0234ddcf6b45",
-      "bytes": 179884
+      "sha256": "44f03f87acaed6571365fa432cc32b3c96f770d007c6dd0a8f9d67307a33b248",
+      "bytes": 169450
     },
     "names/BR.json": {
-      "sha256": "7ab9adac8a39506ab41ef658a16ed36d2b2547494aa5ee271c465de2b5255521",
-      "bytes": 3706
+      "sha256": "c06e04896ac91f3920c13ec7cfa62ec4891e98eef69580472102006cbe82f39b",
+      "bytes": 3485
     },
     "names/CHS.json": {
-      "sha256": "94c1b6cbfe11be5a7fbf610b19fc1d33d35a7d540e9f2cdafa6e9f7939e93f0c",
-      "bytes": 4124
+      "sha256": "11a9e16ebcd1cbf4cb3fb7c0c65d0a72b15c7c4ef2a0ced4cdf301d96fe1b198",
+      "bytes": 3903
     },
     "names/CHT.json": {
-      "sha256": "bcec2283c14016150e3529c0b7f8f9d715bd1bef32c51ccde13daf5a6813578a",
-      "bytes": 4111
+      "sha256": "b080da69dc19a1c95af1fdf2f6b073ceba21390862a1add1e2c180cf00c2d9f7",
+      "bytes": 3890
     },
     "names/CZ.json": {
-      "sha256": "88939118e7514fb758047a37682e4fbde871fd7b31dc57b489c5921934a8cee9",
-      "bytes": 3755
+      "sha256": "78e489253d93e984b533cf257be238fbfc0ed4bad307e8094337d4022ba2e0af",
+      "bytes": 3534
     },
     "names/DE.json": {
-      "sha256": "d033471c0d6a94cba9e8afa5ff05daa8705a7d9f3305c5bd4c13551cd1875d30",
-      "bytes": 3536
+      "sha256": "4f4b273729e52873c51598e38d9e581b3202fffa81deefbb138820170cb521bb",
+      "bytes": 3315
     },
     "names/DK.json": {
-      "sha256": "cf7bed96b87a1c2e0581e1cb784fbb25fdccc21538150d479f74648b2b39ba28",
-      "bytes": 3646
+      "sha256": "a3c84f59c2ac76144aa98c66e1f19b56d38ce60b23b331be8f2dd9aaf24e6a6f",
+      "bytes": 3425
     },
     "names/EL.json": {
-      "sha256": "99edc856ecd935a877fd01cf6025b00d150c9aa3f49e31c9e1d84885a8223c65",
-      "bytes": 6156
+      "sha256": "08a6e96a4eac59196612030e28c9ddbb876b9de4b50ad853a073b99ab8da20e7",
+      "bytes": 5935
     },
     "names/EN.json": {
-      "sha256": "4cd4aab8fafb3a19573a2d8153f2caa9d791e146790c985172e24634af53f89d",
-      "bytes": 3448
+      "sha256": "a41d2217438269a773bbd26da71ce472aa96cd68e5fe7ada1ae71e185447756c",
+      "bytes": 3227
     },
     "names/ES.json": {
-      "sha256": "ae823310be92618d095b8022d2387ebeb73a7a618cf36483c57a0553407c9120",
-      "bytes": 3562
+      "sha256": "9c3909eaf9358f78143e31ae7626b4c817d20d802f795e048e7113b9afef90d0",
+      "bytes": 3341
     },
     "names/FI.json": {
-      "sha256": "4410e7767893c83e866013eafd1e4ef2399495cb914d6bda083934835c3fbe4a",
-      "bytes": 3552
+      "sha256": "8862fdd138d0bb6de9e36931bae230797bf76ca65b55095b54a2f14225bdb4b3",
+      "bytes": 3331
     },
     "names/FR.json": {
-      "sha256": "85d54c8858e0dba3e0dd9cda30b3c0a0348b76eb66ee21b031c3dade159e2d97",
-      "bytes": 3562
+      "sha256": "9aebb18591e9689459d864735dbfe8576b7f0816ab40ce697cb673e9674f6b9a",
+      "bytes": 3341
     },
     "names/GB.json": {
-      "sha256": "3afb89068e47149476e293076b53e0cefbb2ae24f25b30b47ce96300cef820b5",
-      "bytes": 3448
+      "sha256": "f0664f8407fa50e4c6ea816a6fca018a81e0864ddb4bb0ec13b6ecac437945ec",
+      "bytes": 3227
     },
     "names/HU.json": {
-      "sha256": "e3e33e53bb055100ecb6f7f3348716418da89501a993a57fb9e2170d6d7ba61b",
-      "bytes": 3692
+      "sha256": "9a9e329975a21437a75d20b9fe1ed67c6502ba829616dce613d44cf388e47f71",
+      "bytes": 3471
     },
     "names/IT.json": {
-      "sha256": "9b4fcd1e92f2266cee1dad6cbd3409d34400b63d5f7e36e62057c37f061d2c90",
-      "bytes": 3617
+      "sha256": "7086c00894a5b286ad29f3ad4e4d8014ba80fff60b2ccf7d5ebe9a78835b01a8",
+      "bytes": 3396
     },
     "names/JP.json": {
-      "sha256": "abe28522cd2266efe04edee076b7d3ee8aa77ad21feb1d4d5078e404c507e93f",
-      "bytes": 4183
+      "sha256": "b317d3a47e495785af1aba1c56da1d8bc8fb5e0bc00cb2c2afd22d3958aad188",
+      "bytes": 3962
     },
     "names/KO.json": {
-      "sha256": "4e34e8fb0d95fafaf2eaf3cc1c2cca0142f174ba2a6b4885f0684b63c6b1172e",
-      "bytes": 3810
+      "sha256": "17b8e0e314ba934b5ea80fe050d45c7e00300d6bc9139f381205fd056b4aea97",
+      "bytes": 3589
     },
     "names/MX.json": {
-      "sha256": "98ff7a7b0ffcf60e27860cc51ca5ca0d56ec021ab72a528f65f7de61d29c53a3",
-      "bytes": 3566
+      "sha256": "ec53506fbe02ad98c7a64e2583ee6c4a8b525791c24a01f2d0cf0d94f9606e2e",
+      "bytes": 3345
     },
     "names/NL.json": {
-      "sha256": "01806fdcf51ae9480267eb4aecacdffb2980e568d8261709749e1878352be58d",
-      "bytes": 3484
+      "sha256": "50f2d61217015796f373ff048ef17c91cf60cc36456957375b6aaa333d4591fd",
+      "bytes": 3263
     },
     "names/NO.json": {
-      "sha256": "3e84307399a9fd11a607cd0b679445216e6f99c01657d7cec2c51e081c6dc787",
-      "bytes": 3720
+      "sha256": "93e1680ba40d60fec0ca58de4d0d695558b61c3cf484ce755a46c42cf66140b9",
+      "bytes": 3499
     },
     "names/PL.json": {
-      "sha256": "55c08e77d14a6d5f238fc56e2bb0abb1887f998c3120aba1ecdef569f51eedae",
-      "bytes": 3618
+      "sha256": "76a0abf958d4aa20314d52c544edb295807f1ff48f20f8b9b631bacd520eeade",
+      "bytes": 3397
     },
     "names/PT.json": {
-      "sha256": "d938dfdbc7456143cd3c6260cd03ba33b1ccb9d79805e9ac9e733c157745887f",
-      "bytes": 3729
+      "sha256": "61fd4bab6ae7261d154ad956d601e298d54ca40f289b654b13feabbf9c19eeaa",
+      "bytes": 3508
     },
     "names/RU.json": {
-      "sha256": "f8194e530c9a3b6c3df44393c3bc7a7f22901a549287ce9a3ffb2d4be77cccde",
-      "bytes": 6186
+      "sha256": "1492e54a41a6384290a94585eaf802c79e401dde4e94750c78f1c6590c7177a3",
+      "bytes": 5965
     },
     "names/SV.json": {
-      "sha256": "c73caf3d83260b2445e0797e02272af550c5997a25611540d4f8b22bf1d946d0",
-      "bytes": 3367
+      "sha256": "a8c5f655c0a7ec792d9ce9ad9b0a4eaad0de959e1fff45ab828f300341fffb43",
+      "bytes": 3146
     },
     "names/TR.json": {
-      "sha256": "41884bf56e588554adb438e5bc481b94192ef0f2b3c36ce82afcf3ab3e896dfa",
-      "bytes": 3917
+      "sha256": "2f50bb1eb5ae4115c9a1e40ec6f52e6479df8594c5d0c02ad93d296b6130e807",
+      "bytes": 3696
     }
   }
 }
