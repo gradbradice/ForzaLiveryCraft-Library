@@ -1,0 +1,20 @@
+{
+  "id": "chiron-hei-hk",
+  "name": "Chiron Hei HK",
+  "original": "Chiron Hei HK",
+  "authors": "Tamcy; based on Source Han Sans HK",
+  "license": "OFL-1.1",
+  "scripts": [
+    "traditional-chinese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-hei-hk/v2.609/VAR_TTF/ChironHeiHKVF.ttf",
+    "sha256": "899dd63f705d4ba728dd9a6051941e895a751953c903d3ee26f0a53fc0172e3c"
+  },
+  "italic": {
+    "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-hei-hk/v2.609/VAR_TTF/ChironHeiHKItVF.ttf",
+    "sha256": "09e0894c11ecfcd8b3adf4403c89bf74d8d1c9ca585a2cd1a2f20d3a08eef2f5"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/chiron-fonts/chiron-hei-hk/v2.609/LICENSE.md"
+}

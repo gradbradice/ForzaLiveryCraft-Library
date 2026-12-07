@@ -1,0 +1,16 @@
+{
+  "id": "noto-serif-kr",
+  "name": "Noto Serif KR",
+  "original": "Noto Serif KR",
+  "authors": "Google",
+  "license": "OFL-1.1",
+  "scripts": [
+    "korean"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifkr/NotoSerifKR%5Bwght%5D.ttf",
+    "sha256": "11f8d5de6f1b79195efba3828aaa2ec95c1178f5ae976fb23c8d53250a9938f3"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifkr/OFL.txt"
+}

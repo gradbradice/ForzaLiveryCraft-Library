@@ -1,0 +1,16 @@
+{
+    "id":  "orbitron",
+    "name":  "Orbitron LC",
+    "original":  "Orbitron",
+    "authors":  "Matt McInerney",
+    "license":  "OFL-1.1",
+    "scripts":  [
+                    "latin"
+                ],
+    "reservedName":  true,
+    "upright":  {
+                    "url":  "https://raw.githubusercontent.com/google/fonts/main/ofl/orbitron/Orbitron%5Bwght%5D.ttf",
+                    "sha256":  "f42db2dd16e642258e35782916eceb1dcdbea06fb958d77ad71dc5963587e8fd"
+                },
+    "licenseUrl":  "https://raw.githubusercontent.com/google/fonts/main/ofl/orbitron/OFL.txt"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "roboto-condensed",
+  "name": "Roboto Condensed",
+  "original": "Roboto Condensed",
+  "authors": "Google",
+  "license": "OFL-1.1",
+  "scripts": [
+    "latin",
+    "cyrillic"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/robotocondensed/RobotoCondensed%5Bwght%5D.ttf",
+    "sha256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0"
+  },
+  "italic": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/robotocondensed/RobotoCondensed-Italic%5Bwght%5D.ttf",
+    "sha256": "78f643b1923008b00dfc9b371a2ecd4d80a017722925f1a3fac9940be56d1b7d"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/robotocondensed/OFL.txt"
+}

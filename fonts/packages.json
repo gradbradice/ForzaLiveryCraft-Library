@@ -1,0 +1,265 @@
+{
+  "format": "fonts-1",
+  "release": {
+    "tag": "library-1",
+    "baseUrl": "https://github.com/gradbradice/ForzaLiveryCraft-Library/releases/download/library-1/"
+  },
+  "packages": [
+    {
+      "id": "black-han-sans",
+      "name": "Black Han Sans",
+      "file": "black-han-sans.lcfont",
+      "sha256": "45fbf7ee2d8a13bb8a6cde68dbac2dc4200f07c50bfa46633bc99a11cf90c492",
+      "bytes": 314930,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "chiron-go-round-tc",
+      "name": "Chiron GoRound TC",
+      "file": "chiron-go-round-tc.lcfont",
+      "sha256": "ab88bbf010e4b58aab2f251f05e1c5e73338b3db35d427374000c1a5c2bccdb5",
+      "bytes": 26292465,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "chiron-hei-hk",
+      "name": "Chiron Hei HK",
+      "file": "chiron-hei-hk.lcfont",
+      "sha256": "6606eb35022dfb681c705af92ea4458cf477c70b7a5f2a6981863683ad5ffcc8",
+      "bytes": 59274157,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "exo-2",
+      "name": "Exo 2",
+      "file": "exo-2.lcfont",
+      "sha256": "5c6fca66ff37d3129a2d280b4b5bcf3cc1ba1e2921b1b6f67e5d16c469bbce0e",
+      "bytes": 284632,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "gowun-dodum",
+      "name": "Gowun Dodum",
+      "file": "gowun-dodum.lcfont",
+      "sha256": "5c270cb1e6c3d74ceb31d871e15d793fb436697b8161bcc8d8238fadbbbd4d38",
+      "bytes": 1432933,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "huninn",
+      "name": "Huninn",
+      "file": "huninn.lcfont",
+      "sha256": "f5295963aff48c9ea7714520fcdaed9c80fe25bb125241334b8a3f75820ec12e",
+      "bytes": 2832185,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "lxgw-wenkai",
+      "name": "WenKai LC",
+      "file": "lxgw-wenkai.lcfont",
+      "sha256": "17dd1b9da772d884678f51b165e797d956c88c12b99ca7f9082609fcb668527f",
+      "bytes": 12880713,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "lxgw-wenkai-tc",
+      "name": "LXGW WenKai TC",
+      "file": "lxgw-wenkai-tc.lcfont",
+      "sha256": "b1cb236ba713286494739692d4f4619b30a1f6a5e1a3655f13685b0cb023b085",
+      "bytes": 8805182,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "m-plus-rounded-1c",
+      "name": "M PLUS Rounded 1c",
+      "file": "m-plus-rounded-1c.lcfont",
+      "sha256": "f17fd5b038e5814f1e3ca7a60def62c2452acbf4e051c8b8998dba6b50cb22e6",
+      "bytes": 1612276,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "ma-shan-zheng",
+      "name": "Ma Shan Zheng",
+      "file": "ma-shan-zheng.lcfont",
+      "sha256": "2f2ee44efe2caadc90b990594650561931d3b2afb0f58fbb801210833f515c3d",
+      "bytes": 3746493,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "nanum-brush-script",
+      "name": "Brush LC",
+      "file": "nanum-brush-script.lcfont",
+      "sha256": "25826aa8cae5720c92ad4823aa2cd797a997fa363aaadd32a5d2e22326428616",
+      "bytes": 1456770,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "nanum-myeongjo",
+      "name": "Myeongjo LC",
+      "file": "nanum-myeongjo.lcfont",
+      "sha256": "d7abcdaf63fb226348a9e45a1f57958dec7dd95d02f4cbd3c183cbf4cf168a4c",
+      "bytes": 1056699,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-sans",
+      "name": "Noto Sans",
+      "file": "noto-sans.lcfont",
+      "sha256": "aa11e8a35bf0097cf1c16d0ba5ea248563812f9394a7d107a55de53c1d6e515f",
+      "bytes": 2635323,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-sans-jp",
+      "name": "Noto Sans JP",
+      "file": "noto-sans-jp.lcfont",
+      "sha256": "ca7bd2ffb01bacac273a2c3773823b9d5b8aa36dcf1acbd03dbb3e8e5b57072f",
+      "bytes": 5886940,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-sans-kr",
+      "name": "Noto Sans KR",
+      "file": "noto-sans-kr.lcfont",
+      "sha256": "c72fe546597a8f71e06a2c8424fd6e284b03657e173c63e25856e9bfd46663f9",
+      "bytes": 5382389,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-sans-sc",
+      "name": "Noto Sans SC",
+      "file": "noto-sans-sc.lcfont",
+      "sha256": "16e12662128eade49e35df30896779c279d4b94f5f1b95981bd46c2e74ccb834",
+      "bytes": 11336491,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-sans-tc",
+      "name": "Noto Sans TC",
+      "file": "noto-sans-tc.lcfont",
+      "sha256": "ef72ede3d111b31c469219052d764bd439c6cc42b15a865dd0fcd6c30f6df66c",
+      "bytes": 7628285,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-serif",
+      "name": "Noto Serif",
+      "file": "noto-serif.lcfont",
+      "sha256": "594eb3af7efc7e6c680b7bb879b09bc76f712fbdb20e8bfbc18fd48ff9a95c99",
+      "bytes": 2594894,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-serif-jp",
+      "name": "Noto Serif JP",
+      "file": "noto-serif-jp.lcfont",
+      "sha256": "6eb285d440d11960452697d7703eb581ec8f09611a71fc85610ce9f903b139d1",
+      "bytes": 8150621,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-serif-kr",
+      "name": "Noto Serif KR",
+      "file": "noto-serif-kr.lcfont",
+      "sha256": "bc22bbb22dffe79a88523f427c3167f942d7af5bd7d3a4d3bf5bafae038dbc64",
+      "bytes": 9654672,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-serif-sc",
+      "name": "Noto Serif SC",
+      "file": "noto-serif-sc.lcfont",
+      "sha256": "467ace02757eae17a796ab38b7b166bdbcf3f183cb68ec9ba3a479f712c7ced2",
+      "bytes": 15552865,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "noto-serif-tc",
+      "name": "Noto Serif TC",
+      "file": "noto-serif-tc.lcfont",
+      "sha256": "3acca0be19cd34a65e12ff29fbfa7c5e7df00fbe62fb3daba23db917b00e3d5c",
+      "bytes": 10533599,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "orbitron",
+      "name": "Orbitron LC",
+      "file": "orbitron.lcfont",
+      "sha256": "17541ea40ce56da15e612b9183656a99d5fbfa3a8e5279e2df009ec49adcccb8",
+      "bytes": 22894,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "racing-sans-one",
+      "name": "Racing Sans LC",
+      "file": "racing-sans-one.lcfont",
+      "sha256": "2d224c6aca4fdede6443c2ced470a2376d36a19861702084be96d2fb00057e9a",
+      "bytes": 62758,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "roboto-condensed",
+      "name": "Roboto Condensed",
+      "file": "roboto-condensed.lcfont",
+      "sha256": "4cd11a8ae05f38e9380817d3894646f24bb791cb1b2b1520171c5c75cbf7daa3",
+      "bytes": 460574,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "roboto-slab",
+      "name": "Roboto Slab",
+      "file": "roboto-slab.lcfont",
+      "sha256": "f7374949326247f133d40c1b86868d0adc9287351f2870d1e5d3afd60994b9ed",
+      "bytes": 155248,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "russo-one",
+      "name": "Russo Sport",
+      "file": "russo-one.lcfont",
+      "sha256": "1d42b95b65ef9ef83a24ad3e3a255deab149ed8b365d8bc08b865086924f444a",
+      "bytes": 22526,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "shippori-mincho",
+      "name": "Shippori Mincho",
+      "file": "shippori-mincho.lcfont",
+      "sha256": "1ea999e285fe764e928927517b30e73a02be2d540d32784c0540863dfc8104a6",
+      "bytes": 4552491,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "smiley-sans",
+      "name": "Smiley LC",
+      "file": "smiley-sans.lcfont",
+      "sha256": "0c68e86b14d303671660fc4c95bd5f301410acc5f64d884a2101cb88f13129b4",
+      "bytes": 1643860,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "yusei-magic",
+      "name": "Yusei Magic",
+      "file": "yusei-magic.lcfont",
+      "sha256": "866b8b32758b7c9ecf9c7990ccc6cd2d36bca540a44f071e2502b81808f40d2e",
+      "bytes": 1512902,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "zcool-qingke-huangyou",
+      "name": "ZCOOL QingKe HuangYou",
+      "file": "zcool-qingke-huangyou.lcfont",
+      "sha256": "fcf1762a7cbe147f43569264f85419b6ef272f5718965a0ea5507ffe67bab1e3",
+      "bytes": 3538252,
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "zen-kaku-gothic-new",
+      "name": "Zen Kaku Gothic New",
+      "file": "zen-kaku-gothic-new.lcfont",
+      "sha256": "c14dae6b5c7e309199e6a147c4c872e280ec8978bd024c559a17bc1afdbb1c3f",
+      "bytes": 1449537,
+      "license": "OFL-1.1"
+    }
+  ]
+}

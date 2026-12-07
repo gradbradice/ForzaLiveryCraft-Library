@@ -1,0 +1,16 @@
+{
+  "id": "shippori-mincho",
+  "name": "Shippori Mincho",
+  "original": "Shippori Mincho",
+  "authors": "FONTDASU",
+  "license": "OFL-1.1",
+  "scripts": [
+    "japanese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/shipporimincho/ShipporiMincho-Regular.ttf",
+    "sha256": "769b5269f0f9bc6534b352c0e6bd856a566e03ff788f107191c2d835863570b2"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/shipporimincho/OFL.txt"
+}

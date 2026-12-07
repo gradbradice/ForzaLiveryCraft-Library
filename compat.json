@@ -1,0 +1,12967 @@
+{
+  "format": "compat-1",
+  "games": [
+    "fh3",
+    "fh4",
+    "fh5",
+    "fh6"
+  ],
+  "shapes": {
+    "101": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "102": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "103": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "104": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "105": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "106": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "107": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "108": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "109": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "110": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "111": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "112": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "113": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "114": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "115": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "116": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "117": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "118": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "119": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "120": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "121": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "122": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "123": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "124": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "125": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "126": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "127": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "128": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "129": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "130": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "131": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "132": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "133": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "134": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "135": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "136": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "137": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "138": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "139": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "140": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "201": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "202": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "203": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "204": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "205": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "206": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "207": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "208": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "209": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "210": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "211": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "212": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "213": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "214": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "215": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "216": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "217": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "218": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "219": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "220": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "221": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "222": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "223": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "224": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "225": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "226": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "227": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "228": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "229": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "230": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "231": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "232": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "233": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "234": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "235": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "236": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "237": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "238": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "239": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "240": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "301": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "302": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "303": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "304": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "305": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "306": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "307": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "308": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "309": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "310": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "311": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "312": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "313": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "314": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "315": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "316": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "317": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "318": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "319": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "320": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "321": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "322": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "323": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "324": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "325": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "326": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "327": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "328": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "329": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "330": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "331": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "332": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "333": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "334": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "335": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "336": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "337": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "338": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "339": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "340": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "401": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "402": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "403": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "404": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "405": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "406": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "407": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "408": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "409": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "410": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "411": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "412": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "413": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "414": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "415": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "416": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "417": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "418": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "419": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "420": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "421": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "422": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "423": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "424": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "425": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "426": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "427": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "428": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "429": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "430": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "431": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "432": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "433": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "434": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "435": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "436": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "437": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "438": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "439": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "440": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "501": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "502": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "503": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "504": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "505": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "506": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "507": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "508": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "509": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "510": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "511": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "512": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "513": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "514": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "515": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "516": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "517": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "518": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "519": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "520": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "521": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "522": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "523": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "524": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "525": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "526": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "527": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "528": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "529": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "530": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "531": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "532": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "533": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "534": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "535": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "536": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "537": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "538": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "539": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "540": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "601": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "602": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "603": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "604": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "605": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "606": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "607": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "608": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "609": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "610": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "611": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "612": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "613": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "614": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "615": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "616": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "617": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "618": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "619": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "620": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "621": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "622": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "623": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "624": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "625": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "626": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "627": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "628": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "629": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "630": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "631": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "632": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "633": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "634": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "635": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "636": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "637": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "638": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "639": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "640": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "701": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "702": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "703": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "704": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "705": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "706": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "707": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "708": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "709": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "710": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "711": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "712": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "713": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "714": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "715": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "716": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "717": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "718": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "719": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "720": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "721": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "722": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "723": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "724": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "725": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "726": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "727": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "728": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "729": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "730": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "731": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "732": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "733": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "734": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "735": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "736": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "737": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "738": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "739": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "740": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "801": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "802": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "803": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "804": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "805": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "806": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "807": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "808": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "809": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "810": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "811": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "812": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "813": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "814": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "815": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "816": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "817": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "818": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "819": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "820": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "821": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "822": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "823": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "824": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "825": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "826": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "827": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "828": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "829": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "830": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "831": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "832": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "833": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "834": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "835": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "836": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "837": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "838": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "839": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "840": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "901": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "902": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "903": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "904": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "905": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "906": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "907": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "908": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "909": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "910": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "911": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "912": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "913": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "914": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "915": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "916": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "917": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "918": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "919": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "920": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "921": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "922": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "923": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "924": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "925": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "926": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "927": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "928": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "929": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "930": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "931": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "932": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "933": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "934": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "935": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "936": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "937": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "938": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "939": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "940": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1201": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1202": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1203": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1204": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1205": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1206": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1207": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1208": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1209": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1210": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1211": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1212": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1213": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1214": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1215": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1216": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1217": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1218": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1219": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1220": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1221": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1222": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1223": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1224": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1225": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1226": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1227": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1228": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1229": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1230": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1231": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1232": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1233": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1234": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1235": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1236": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1237": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1238": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1239": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1240": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1301": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1302": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1303": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1304": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1305": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1306": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1307": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1308": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1309": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1310": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1311": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1312": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1313": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1314": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1315": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1316": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1317": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1318": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1319": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1320": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1321": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1322": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1323": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1324": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1325": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1326": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1327": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1328": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1329": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1330": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1331": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1332": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1333": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1334": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1335": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1336": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1337": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1338": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1339": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1340": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1401": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1402": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1403": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1404": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1405": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1406": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1407": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1408": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1409": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1410": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1411": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1412": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1413": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1414": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1415": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1416": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1417": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1418": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1419": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1420": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1421": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1422": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1423": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1424": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1425": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1426": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1427": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1428": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1429": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1430": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1431": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1432": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1433": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1434": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1435": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1436": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1437": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1438": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1439": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1440": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1501": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1502": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1503": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1504": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1505": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1506": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1507": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1508": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1509": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1510": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1511": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1512": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1513": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1514": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1515": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1516": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1517": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1518": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1519": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1520": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1521": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1522": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1523": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1524": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1525": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1526": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1527": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1528": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1529": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1530": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1531": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1532": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1533": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1534": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1535": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1536": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1537": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1538": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1539": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1540": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1601": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1602": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1603": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1604": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1605": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1606": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1607": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1608": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1609": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1610": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1611": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1612": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1613": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1614": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1615": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1616": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1617": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1618": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1619": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1620": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1621": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1622": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1623": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1624": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1625": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1626": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1627": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1628": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1629": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1630": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1631": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1632": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1633": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1634": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1635": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1636": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1637": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1638": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1639": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1640": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1701": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1702": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1703": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1704": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1705": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1706": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1707": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1708": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1709": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1710": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1711": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1712": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1713": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1714": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1715": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1716": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1717": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1718": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1719": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1720": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1721": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1722": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1723": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1724": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1725": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1726": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1727": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1728": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1729": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1730": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1731": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1732": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1733": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1734": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1735": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1736": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1737": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1738": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1739": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1740": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1801": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1802": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1803": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1804": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1805": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1806": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1807": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1808": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1809": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1810": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1811": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1812": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1813": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1814": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1815": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1816": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1817": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1818": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1819": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1820": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1821": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1822": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1823": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1824": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1825": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1826": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1827": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1828": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1829": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1830": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1831": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1832": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1833": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1834": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1835": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1836": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1837": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1838": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1839": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1840": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1901": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1902": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1903": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1904": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1905": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1906": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1907": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1908": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1909": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1910": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1911": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1912": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1913": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1914": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1915": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1916": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1917": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1918": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1919": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1920": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1921": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1922": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1923": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1924": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1925": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1926": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1927": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1928": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1929": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1930": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1931": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1932": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1933": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1934": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1935": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1936": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1937": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1938": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1939": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1940": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2000": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2001": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2002": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2003": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2004": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2005": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2006": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2007": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2008": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2009": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2010": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2011": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2012": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2013": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2014": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2015": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2016": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2017": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2018": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2019": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2020": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2021": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2022": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2023": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2024": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2025": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2026": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2027": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2028": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2029": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2030": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2031": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2032": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2033": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2034": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2035": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2036": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2037": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2038": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2039": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2040": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2101": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2102": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2103": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2104": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2105": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2106": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2107": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2108": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2109": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2110": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2111": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2112": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2113": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2114": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2115": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2116": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2117": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2118": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2119": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2120": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2121": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2122": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2123": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2124": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2125": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2126": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2127": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2128": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2129": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2130": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2131": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2132": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2133": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2134": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2135": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2136": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2137": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2138": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2139": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2140": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2201": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2202": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2203": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2204": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2205": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2206": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2207": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2208": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2209": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2210": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2211": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2212": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2213": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2214": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2215": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2216": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2217": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2218": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2219": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2220": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2221": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2222": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2223": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2224": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2225": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2226": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2227": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2228": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2229": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2230": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2231": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2232": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2233": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2234": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2235": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2236": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2237": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2238": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2239": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2240": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2301": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2302": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2303": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2304": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2305": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2306": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2307": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2308": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2309": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2310": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2311": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2312": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2313": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2314": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2315": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2316": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2317": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2318": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2319": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2320": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2321": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2322": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2323": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2324": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2325": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2326": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2327": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2328": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2329": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2330": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2331": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2332": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2333": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2334": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2335": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2336": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2337": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2338": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2339": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2340": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2401": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2402": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2403": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2404": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2405": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2406": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2407": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2408": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2409": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2410": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2411": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2412": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2413": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2414": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2415": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2416": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2417": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2418": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2419": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2420": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2421": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2422": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2423": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2424": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2425": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2426": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2427": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2428": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2429": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2430": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2431": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2432": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2433": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2434": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2435": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2436": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2437": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2438": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2439": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2440": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2501": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2502": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2503": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2504": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2505": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2506": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2507": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2508": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2509": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2510": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2511": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2512": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2513": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2514": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2515": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2516": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2517": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2518": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2519": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2520": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2521": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2522": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2523": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2524": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2525": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2526": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2527": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2528": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2529": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2530": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2531": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2532": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2533": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2534": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2535": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2536": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2537": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2538": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2539": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2540": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2601": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2602": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2603": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2604": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2605": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2606": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2607": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2608": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2609": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2610": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2611": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2612": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2613": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2614": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2615": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2616": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2617": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2618": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2619": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2620": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2621": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2622": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2623": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2624": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2625": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2626": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2627": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2628": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2629": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2630": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2631": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2632": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2633": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2634": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2635": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2636": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2637": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2638": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2639": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2640": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2701": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2702": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2703": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2704": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2705": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2706": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2707": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2708": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2709": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2710": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2711": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2712": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2713": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2714": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2715": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2716": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2717": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2718": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2719": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2720": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2721": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2722": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2723": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2724": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2725": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2726": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2727": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2728": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2729": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2730": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2731": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2732": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2733": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2734": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2735": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2736": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2737": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2738": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2739": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2740": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2801": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2802": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2803": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2804": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2805": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2806": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2807": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2808": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2809": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2810": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2811": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2812": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2813": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2814": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2815": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2816": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2817": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2818": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2819": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2820": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2821": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2822": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2823": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2824": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2825": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2826": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2827": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2828": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2829": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2830": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2831": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2832": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2833": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2834": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2835": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2836": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2837": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2838": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2839": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2840": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2901": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2902": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2903": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2904": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2905": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2906": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2907": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2908": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2909": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2910": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2911": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2912": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2913": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2914": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2915": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2916": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2917": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2918": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2919": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2920": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2921": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2922": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2923": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2924": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2925": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2926": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2927": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2928": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2929": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2930": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2931": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2932": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2933": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2934": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2935": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2936": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2937": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2938": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2939": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2940": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3000": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3001": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3002": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3003": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3004": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3005": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3006": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3007": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3008": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3009": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3010": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3011": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3012": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3013": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3014": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3015": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3016": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3017": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3018": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3019": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3020": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3021": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3022": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3023": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3024": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3025": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3026": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3027": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3028": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3029": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3030": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3031": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3032": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3033": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3034": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3035": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3036": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3037": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3038": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3039": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3040": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3101": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3102": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3103": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3104": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3105": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3106": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3107": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3108": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3109": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3110": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3111": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3112": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3113": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3114": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3115": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3116": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3117": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3118": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3119": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3120": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3121": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3122": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3123": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3124": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3125": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3126": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3127": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3128": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3129": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3130": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3131": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3132": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3133": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3134": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3135": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3136": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3137": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3138": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3139": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3140": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3201": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3202": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3203": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3204": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3205": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3206": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3207": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3208": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3209": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3210": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3211": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3212": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3213": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3214": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3215": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3216": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3217": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3218": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3219": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3220": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3221": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3222": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3223": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3224": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3225": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3226": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3227": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3228": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3229": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3230": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3231": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3232": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3233": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3234": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3235": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3236": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3237": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3238": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3239": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3240": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3301": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3302": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3303": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3304": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3305": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3306": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3307": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3308": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3309": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3310": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3311": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3312": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3313": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3314": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3315": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3316": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3317": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3318": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3319": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3320": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3321": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3322": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3323": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3324": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3325": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3326": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3327": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3328": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3329": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3330": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3331": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3332": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3333": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3334": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3335": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3336": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3337": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3338": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3339": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3340": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3401": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3402": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3403": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3404": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3405": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3406": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3407": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3408": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3409": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3410": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3411": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3412": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3413": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3414": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3415": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3416": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3417": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3418": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3419": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3420": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3421": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3422": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3423": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3424": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3425": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3426": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3427": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3428": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3429": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3430": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3431": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3432": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3433": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3434": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3435": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3436": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3437": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3438": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3439": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3440": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3501": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3502": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3503": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3504": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3505": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3506": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3507": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3508": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3509": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3510": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3511": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3512": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3513": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3514": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3515": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3516": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3517": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3518": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3519": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3520": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3521": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3522": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3523": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3524": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3525": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3526": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3527": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3528": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3529": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3530": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3531": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3532": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3533": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3534": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3535": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3536": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3537": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3538": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3539": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3540": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3601": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3602": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3603": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3604": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3605": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3606": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3607": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3608": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3609": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3610": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3611": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3612": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3613": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3614": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3615": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3616": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3617": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3618": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3619": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3620": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3621": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3622": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3623": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3624": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3625": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3626": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3627": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3628": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3629": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3630": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3631": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3632": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3633": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3634": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3635": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3636": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3637": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3638": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3639": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3640": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3701": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3702": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3703": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3704": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3705": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3706": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3707": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3708": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3709": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3710": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3711": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3712": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3713": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3714": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3715": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3716": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3717": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3718": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3719": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3720": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3721": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3722": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3723": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3724": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3725": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3726": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3727": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3728": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3729": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3730": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3731": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3732": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3733": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3734": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3735": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3736": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3737": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3738": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3739": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3740": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3801": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3802": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3803": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3804": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3805": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3806": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3807": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3808": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3809": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3810": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3811": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3812": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3813": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3814": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3815": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3816": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3817": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3818": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3819": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3820": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3821": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3822": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3823": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3824": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3825": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3826": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3827": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3828": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3829": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3830": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3831": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3832": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3833": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3834": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3835": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3836": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3837": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3838": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3839": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3840": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ]
+  },
+  "logos": {
+    "2": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "3": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "4": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "6": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "7": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "9": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "10": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "12": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "13": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "14": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "15": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "16": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "17": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "19": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "20": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "21": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "22": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "23": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "24": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "27": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "28": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "29": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "31": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "33": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "34": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "35": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "36": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "37": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "38": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "39": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "40": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "41": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "42": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "43": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "44": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "46": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "47": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "48": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "49": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "50": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "51": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "52": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "53": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "54": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "56": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "57": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "58": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "59": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "60": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "61": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "62": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "65": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "66": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "67": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "68": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "69": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "70": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "71": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "72": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "73": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "75": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "76": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "77": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "78": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "79": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "80": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "82": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "83": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "84": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "85": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "86": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "87": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "88": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "89": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "90": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "92": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "94": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "95": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "96": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "97": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "98": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "100": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "101": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "102": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "103": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "105": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "106": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "107": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "108": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "109": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "110": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "111": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "112": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "113": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "114": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "115": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "116": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "117": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "118": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "119": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "120": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "122": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "124": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "125": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "126": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "127": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "129": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "131": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "132": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "133": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "134": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "135": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "136": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "137": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "138": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "139": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "140": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "141": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "143": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "144": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "145": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "146": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "147": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "148": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "149": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "150": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "153": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "154": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "155": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "156": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "158": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "159": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "160": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "163": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "164": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "166": [
+      "same",
+      "same",
+      "differs",
+      "present"
+    ],
+    "170": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "171": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "172": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "173": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "175": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "176": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "178": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "180": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "181": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "182": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "185": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "186": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "187": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "188": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "189": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "191": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "192": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "193": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "194": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "195": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "196": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "197": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "198": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "199": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "200": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "201": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "203": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "204": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "206": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "207": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "208": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "209": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "211": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "213": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "214": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "215": [
+      "same",
+      "differs",
+      "differs",
+      "present"
+    ],
+    "217": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "218": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "219": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "220": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "221": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "222": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "223": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "224": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "225": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "226": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "227": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "228": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "229": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "230": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "231": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "232": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "233": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "235": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "236": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "237": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "238": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "239": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "240": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "241": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "242": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "246": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "247": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "248": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "249": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "250": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "251": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "252": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "254": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "255": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "256": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "257": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "258": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "259": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "260": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "261": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "262": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "263": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "264": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "265": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "266": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "267": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "269": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "270": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "271": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "272": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "273": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "274": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "275": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "276": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "277": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "278": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "279": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "282": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "283": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "284": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "286": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "288": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "289": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "290": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "293": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "294": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "295": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "296": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "297": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "298": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "299": [
+      "same",
+      "same",
+      "differs",
+      "present"
+    ],
+    "300": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "301": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "302": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "304": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "305": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "306": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "307": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "308": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "310": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "311": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "313": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "314": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "315": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "316": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "317": [
+      "same",
+      "same",
+      "same",
+      "differs"
+    ],
+    "318": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "319": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "321": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "322": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "323": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "324": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "325": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "326": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "327": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "328": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "329": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "330": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "331": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "332": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "333": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "334": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "335": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "336": [
+      "same",
+      "same",
+      "same",
+      "differs"
+    ],
+    "337": [
+      "same",
+      "same",
+      "differs",
+      "same"
+    ],
+    "338": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "339": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "340": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "341": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "342": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "343": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "344": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "345": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "346": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "347": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "349": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "350": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "351": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "352": [
+      "present",
+      "same",
+      "same",
+      "same"
+    ],
+    "353": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "354": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "355": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "356": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "357": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "358": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "359": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "360": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "361": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "362": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "363": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "364": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "365": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "366": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "367": [
+      "absent",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "368": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "369": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "370": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "371": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "372": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "373": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "374": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "375": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "376": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "377": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "378": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "379": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "380": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "381": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "382": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "383": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "384": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "385": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "386": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "387": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "388": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "389": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "390": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "391": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "392": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "393": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "394": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "395": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "396": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "397": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "398": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "399": [
+      "present",
+      "present",
+      "same",
+      "same"
+    ],
+    "400": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "401": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "402": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "403": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "404": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "405": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "406": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "407": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "408": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "409": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "410": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "413": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "414": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "415": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "416": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "417": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "418": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "419": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "420": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "421": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "422": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "423": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "424": [
+      "same",
+      "same",
+      "differs",
+      "same"
+    ],
+    "425": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "426": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "427": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "428": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "429": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "430": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "431": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "432": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "433": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "434": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "435": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "436": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "437": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "438": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "439": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "440": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "441": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "442": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "443": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "444": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "445": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "446": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "447": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "448": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "449": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "450": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "452": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "453": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "454": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "455": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "456": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "457": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "458": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "459": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "460": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "461": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "462": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "463": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "464": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "466": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "467": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "468": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "469": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "470": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "471": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "472": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "473": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "474": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "475": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "476": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "477": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "478": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "479": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "480": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "481": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "482": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "483": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "484": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "485": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "486": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "487": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "488": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "489": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "490": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "491": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "492": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "493": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "494": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "495": [
+      "same",
+      "same",
+      "same",
+      "differs"
+    ],
+    "497": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "498": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "499": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "500": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "501": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "502": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "503": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "504": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "505": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "506": [
+      "same",
+      "differs",
+      "absent",
+      "absent"
+    ],
+    "507": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "508": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "509": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "510": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "511": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "512": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "513": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "514": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "515": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "516": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "517": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "518": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "519": [
+      "present",
+      "same",
+      "same",
+      "same"
+    ],
+    "520": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "521": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "522": [
+      "present",
+      "present",
+      "same",
+      "same"
+    ],
+    "523": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "524": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "526": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "527": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "528": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "529": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "530": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "531": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "532": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "533": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "534": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "535": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "536": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "537": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "538": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "539": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "540": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "541": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "542": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "543": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "544": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "545": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "546": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "547": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "548": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "549": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "550": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "551": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "1001": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "1002": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "1003": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1004": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1005": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "1006": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1007": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1008": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1009": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "1010": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "1011": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1012": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "1013": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "1014": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "1015": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2000": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2001": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2002": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2003": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "2004": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "2005": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2006": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2008": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "2009": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "2010": [
+      "same",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "2011": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "2012": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "2013": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2014": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2015": [
+      "same",
+      "differs",
+      "differs",
+      "differs"
+    ],
+    "2016": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2017": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2018": [
+      "absent",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "2019": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2020": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2021": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2022": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2023": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2024": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2025": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2026": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2027": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2028": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2029": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2030": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2031": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2032": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2033": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2034": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2035": [
+      "absent",
+      "same",
+      "absent",
+      "absent"
+    ],
+    "2036": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2037": [
+      "absent",
+      "same",
+      "same",
+      "present"
+    ],
+    "2038": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2039": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2040": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2041": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2042": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2043": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2044": [
+      "absent",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "2045": [
+      "absent",
+      "same",
+      "present",
+      "present"
+    ],
+    "2046": [
+      "absent",
+      "same",
+      "differs",
+      "differs"
+    ],
+    "2047": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "2048": [
+      "absent",
+      "same",
+      "present",
+      "present"
+    ],
+    "2049": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2050": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2051": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2052": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2053": [
+      "absent",
+      "present",
+      "present",
+      "present"
+    ],
+    "2054": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2055": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2056": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2057": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2058": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2059": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2060": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2061": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2062": [
+      "absent",
+      "absent",
+      "same",
+      "differs"
+    ],
+    "2063": [
+      "absent",
+      "same",
+      "present",
+      "present"
+    ],
+    "2065": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2070": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2071": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2072": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2073": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2074": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2075": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2076": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2077": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2078": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2079": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2080": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2081": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2082": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2083": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2084": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2085": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2086": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "2087": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2088": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2089": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2090": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2091": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2092": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2093": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2094": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2095": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2096": [
+      "absent",
+      "absent",
+      "present",
+      "same"
+    ],
+    "2097": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2098": [
+      "absent",
+      "absent",
+      "same",
+      "present"
+    ],
+    "2099": [
+      "absent",
+      "absent",
+      "present",
+      "present"
+    ],
+    "2100": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "2101": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "2115": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "2132": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "2135": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "2137": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "2153": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "3001": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "3002": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "3003": [
+      "same",
+      "differs",
+      "differs",
+      "present"
+    ],
+    "3004": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3005": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3006": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3007": [
+      "same",
+      "differs",
+      "differs",
+      "present"
+    ],
+    "3008": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "3009": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "3010": [
+      "same",
+      "same",
+      "same",
+      "present"
+    ],
+    "3011": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3012": [
+      "same",
+      "same",
+      "differs",
+      "present"
+    ],
+    "3013": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3014": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3015": [
+      "present",
+      "present",
+      "present",
+      "present"
+    ],
+    "3016": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3017": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3018": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3019": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3020": [
+      "same",
+      "same",
+      "same",
+      "differs"
+    ],
+    "3021": [
+      "same",
+      "same",
+      "absent",
+      "absent"
+    ],
+    "3022": [
+      "same",
+      "same",
+      "same",
+      "same"
+    ],
+    "3023": [
+      "same",
+      "differs",
+      "differs",
+      "present"
+    ],
+    "3024": [
+      "absent",
+      "same",
+      "same",
+      "present"
+    ],
+    "10000": [
+      "absent",
+      "same",
+      "same",
+      "same"
+    ],
+    "10001": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "10002": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "10003": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "10004": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "10005": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "10006": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "10007": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "10008": [
+      "absent",
+      "absent",
+      "same",
+      "same"
+    ],
+    "10009": [
+      "absent",
+      "absent",
+      "same",
+      "differs"
+    ],
+    "10010": [
+      "absent",
+      "absent",
+      "same",
+      "differs"
+    ],
+    "10011": [
+      "absent",
+      "absent",
+      "same",
+      "differs"
+    ],
+    "10012": [
+      "absent",
+      "absent",
+      "same",
+      "absent"
+    ],
+    "10013": [
+      "absent",
+      "absent",
+      "same",
+      "absent"
+    ],
+    "10014": [
+      "absent",
+      "absent",
+      "same",
+      "absent"
+    ],
+    "11000": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11001": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11002": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11003": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11004": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11005": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11006": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11007": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11008": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11009": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11010": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11011": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11012": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11013": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11014": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11015": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11016": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11017": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11018": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11019": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11020": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11021": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11022": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11023": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11024": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11025": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11026": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11027": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11028": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11029": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11030": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11031": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11032": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11033": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11034": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11035": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11036": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11037": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11038": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11039": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11040": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11041": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11042": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11043": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11044": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11045": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11046": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11047": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11048": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11049": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11050": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11051": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11052": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11053": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11054": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11055": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11056": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11057": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "11058": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11059": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11060": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11061": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11062": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11063": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11064": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "11065": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11066": [
+      "absent",
+      "absent",
+      "absent",
+      "present"
+    ],
+    "11067": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11068": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11069": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11070": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11071": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11072": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11073": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11074": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11075": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11076": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ],
+    "11077": [
+      "absent",
+      "absent",
+      "absent",
+      "same"
+    ]
+  }
+}

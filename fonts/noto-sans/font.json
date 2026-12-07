@@ -1,0 +1,21 @@
+{
+  "id": "noto-sans",
+  "name": "Noto Sans",
+  "original": "Noto Sans",
+  "authors": "Google",
+  "license": "OFL-1.1",
+  "scripts": [
+    "latin",
+    "cyrillic"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/NotoSans%5Bwdth,wght%5D.ttf",
+    "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d"
+  },
+  "italic": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/NotoSans-Italic%5Bwdth,wght%5D.ttf",
+    "sha256": "58e6e0ebd1931b29a365aa2d3e2ee9a9e831a3af7cf3ad1462d4e72154f0b291"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/OFL.txt"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chiron-go-round-tc",
+  "name": "Chiron GoRound TC",
+  "original": "Chiron GoRound TC",
+  "authors": "Tamcy; based on Chiron Hei HK",
+  "license": "OFL-1.1",
+  "scripts": [
+    "traditional-chinese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-go-round-tc/v1.011/VAR_TTF/ChironGoRoundTCVF.ttf",
+    "sha256": "ae3e478d82ff5eb2d4c62855915683277a09bbf3c7bd9136631d394c514ea17b"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/chiron-fonts/chiron-go-round-tc/v1.011/LICENSE.md"
+}

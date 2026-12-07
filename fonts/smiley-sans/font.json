@@ -1,0 +1,17 @@
+{
+  "id": "smiley-sans",
+  "name": "Smiley LC",
+  "original": "Smiley Sans",
+  "authors": "atelierAnchor; design by oooooohmygosh, Nagisa Chen and others",
+  "license": "OFL-1.1",
+  "scripts": [
+    "simplified-chinese"
+  ],
+  "reservedName": true,
+  "upright": {
+    "url": "https://github.com/atelier-anchor/smiley-sans/releases/download/v2.0.1/smiley-sans-v2.0.1.zip",
+    "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4",
+    "entry": "SmileySans-Oblique.ttf"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/atelier-anchor/smiley-sans/main/LICENSE"
+}

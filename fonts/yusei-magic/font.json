@@ -1,0 +1,16 @@
+{
+  "id": "yusei-magic",
+  "name": "Yusei Magic",
+  "original": "Yusei Magic",
+  "authors": "Tanukizamurai",
+  "license": "OFL-1.1",
+  "scripts": [
+    "japanese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/yuseimagic/YuseiMagic-Regular.ttf",
+    "sha256": "82098615f39ed9da6a8ccc674b9006e49c70dd5b775a7a1697f6bedd22ce25a2"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/yuseimagic/OFL.txt"
+}

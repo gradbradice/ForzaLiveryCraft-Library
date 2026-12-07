@@ -1,0 +1,16 @@
+{
+  "id": "noto-serif-sc",
+  "name": "Noto Serif SC",
+  "original": "Noto Serif SC",
+  "authors": "Google / Adobe (Noto CJK)",
+  "license": "OFL-1.1",
+  "scripts": [
+    "simplified-chinese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/NotoSerifSC%5Bwght%5D.ttf",
+    "sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/OFL.txt"
+}

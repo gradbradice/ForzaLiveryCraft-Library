@@ -1,0 +1,16 @@
+{
+  "id": "nanum-brush-script",
+  "name": "Brush LC",
+  "original": "Nanum Brush Script",
+  "authors": "Sandoll Communication",
+  "license": "OFL-1.1",
+  "scripts": [
+    "korean"
+  ],
+  "reservedName": true,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/nanumbrushscript/NanumBrushScript-Regular.ttf",
+    "sha256": "27ceaf578c96f594cdf07fe0181b251790acbb746a164e45c1f6473f89911a31"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/nanumbrushscript/OFL.txt"
+}

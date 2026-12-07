@@ -1,0 +1,16 @@
+{
+  "id": "huninn",
+  "name": "Huninn",
+  "original": "Huninn (jf open \u7C89\u5713)",
+  "authors": "justfont; design by Chiaki.C, Ho Ching-Ru and others",
+  "license": "OFL-1.1",
+  "scripts": [
+    "traditional-chinese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://github.com/justfont/Huninn/releases/download/v1.003/Huninn-Regular.ttf",
+    "sha256": "6f2b79de0ee013f260fc88b4c668969e34fdfe87b7daeecaeeb5ad5a97eb9883"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/justfont/huninn/master/OFL.txt"
+}

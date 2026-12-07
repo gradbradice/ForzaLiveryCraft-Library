@@ -1,0 +1,16 @@
+{
+  "id": "lxgw-wenkai-tc",
+  "name": "LXGW WenKai TC",
+  "original": "LXGW WenKai TC",
+  "authors": "LXGW WenKai Project Authors (LXGW, Francis Chow); based on Klee One by FONTWORKS",
+  "license": "OFL-1.1",
+  "scripts": [
+    "traditional-chinese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+    "sha256": "6662480a3f95b4a90c80b189c679617a48adce3a505118a6af63ce5a482b83fa"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenkaiTC/main/OFL.txt"
+}

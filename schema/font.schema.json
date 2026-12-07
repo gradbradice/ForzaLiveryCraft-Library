@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "fonts/<font>/font.json",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "original",
+    "authors",
+    "license",
+    "scripts",
+    "reservedName",
+    "upright",
+    "licenseUrl"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "original": {
+      "type": "string"
+    },
+    "authors": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string"
+    },
+    "scripts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "reservedName": {
+      "type": "boolean"
+    },
+    "upright": {
+      "type": "object",
+      "required": [
+        "url",
+        "sha256"
+      ],
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "entry": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "italic": {
+      "type": "object",
+      "required": [
+        "url",
+        "sha256"
+      ],
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "entry": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "licenseUrl": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    }
+  }
+}

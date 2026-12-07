@@ -1,0 +1,21 @@
+{
+  "id": "exo-2",
+  "name": "Exo 2",
+  "original": "Exo 2",
+  "authors": "Natanael Gama",
+  "license": "OFL-1.1",
+  "scripts": [
+    "latin",
+    "cyrillic"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/exo2/Exo2%5Bwght%5D.ttf",
+    "sha256": "205a448676a2586f9c57c25f3d5c58ca8db7e6cf5edf7506783a010c6fe2bfb5"
+  },
+  "italic": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/exo2/Exo2-Italic%5Bwght%5D.ttf",
+    "sha256": "bad568cea9ed23d6ae4aea41ad3f7747752952aabdd85d7f01474af392a21b32"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/exo2/OFL.txt"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "zen-kaku-gothic-new",
+  "name": "Zen Kaku Gothic New",
+  "original": "Zen Kaku Gothic New",
+  "authors": "Yoshimichi Ohira",
+  "license": "OFL-1.1",
+  "scripts": [
+    "japanese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/zenkakugothicnew/ZenKakuGothicNew-Regular.ttf",
+    "sha256": "b840cd07a67d89cacca44249ae49aa99ee7640eb5ce623be8d8983d6aabac801"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/zenkakugothicnew/OFL.txt"
+}

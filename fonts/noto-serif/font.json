@@ -1,0 +1,21 @@
+{
+  "id": "noto-serif",
+  "name": "Noto Serif",
+  "original": "Noto Serif",
+  "authors": "Google",
+  "license": "OFL-1.1",
+  "scripts": [
+    "latin",
+    "cyrillic"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserif/NotoSerif%5Bwdth,wght%5D.ttf",
+    "sha256": "4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713"
+  },
+  "italic": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserif/NotoSerif-Italic%5Bwdth,wght%5D.ttf",
+    "sha256": "e87acbc6c0efd0d9a20d6a8cbbda2b266c14be3a3a6f5af8ec9d7b2460570ad1"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserif/OFL.txt"
+}

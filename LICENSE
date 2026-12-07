@@ -1,0 +1,12 @@
+ForzaLiveryCraft-Library
+Copyright 2026 bradice
+
+The data of this repository (files under catalog/, games/, names/, compat.json, index.json) is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt the data for any purpose, including commercially, provided you give appropriate credit to
+Forza Livery Craft, link to the license, and indicate if changes were made.
+
+License: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Each font keeps its own license, in its package and in fonts/<id>/font.json.

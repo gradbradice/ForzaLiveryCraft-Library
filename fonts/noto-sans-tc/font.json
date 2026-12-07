@@ -1,0 +1,16 @@
+{
+  "id": "noto-sans-tc",
+  "name": "Noto Sans TC",
+  "original": "Noto Sans TC",
+  "authors": "Google / Adobe (Noto CJK)",
+  "license": "OFL-1.1",
+  "scripts": [
+    "traditional-chinese"
+  ],
+  "reservedName": true,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanstc/NotoSansTC%5Bwght%5D.ttf",
+    "sha256": "864727d210d54f2537bbe23b3a839436c3992af72de9322af5270897246bd44f"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanstc/OFL.txt"
+}

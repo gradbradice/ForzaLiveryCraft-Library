@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "compat.json",
+  "type": "object",
+  "required": [
+    "format",
+    "games",
+    "shapes",
+    "logos"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "type": "string"
+    },
+    "games": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "shapes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "same",
+            "differs",
+            "absent",
+            "present"
+          ]
+        }
+      }
+    },
+    "logos": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "same",
+            "differs",
+            "absent",
+            "present"
+          ]
+        }
+      }
+    }
+  }
+}

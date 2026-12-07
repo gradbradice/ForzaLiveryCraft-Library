@@ -1,0 +1,17 @@
+{
+  "id": "russo-one",
+  "name": "Russo Sport",
+  "original": "Russo One",
+  "authors": "Jovanny Lemonad",
+  "license": "OFL-1.1",
+  "scripts": [
+    "latin",
+    "cyrillic"
+  ],
+  "reservedName": true,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/russoone/RussoOne-Regular.ttf",
+    "sha256": "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/russoone/OFL.txt"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "roboto-slab",
+  "name": "Roboto Slab",
+  "original": "Roboto Slab",
+  "authors": "Google",
+  "license": "Apache-2.0",
+  "scripts": [
+    "latin",
+    "cyrillic"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/apache/robotoslab/RobotoSlab%5Bwght%5D.ttf",
+    "sha256": "786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/apache/robotoslab/LICENSE.txt"
+}

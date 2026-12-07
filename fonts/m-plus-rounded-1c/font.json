@@ -1,0 +1,16 @@
+{
+  "id": "m-plus-rounded-1c",
+  "name": "M PLUS Rounded 1c",
+  "original": "M PLUS Rounded 1c",
+  "authors": "Coji Morishita, M\u002B Fonts Project",
+  "license": "OFL-1.1",
+  "scripts": [
+    "japanese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/mplusrounded1c/MPLUSRounded1c-Regular.ttf",
+    "sha256": "fd003ca21668b7f1ab5665accd1a785587b75e18b8edff65c663fa6facefd882"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/coz-m/MPLUS_FONTS/master/OFL.txt"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "gowun-dodum",
+  "name": "Gowun Dodum",
+  "original": "Gowun Dodum",
+  "authors": "Yanghee Ryu",
+  "license": "OFL-1.1",
+  "scripts": [
+    "korean"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/gowundodum/GowunDodum-Regular.ttf",
+    "sha256": "a6e457933227483a11758fd0947bc74422a106d46f0bf057fdaa5af94a30067d"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/gowundodum/OFL.txt"
+}

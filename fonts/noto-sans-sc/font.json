@@ -1,0 +1,16 @@
+{
+  "id": "noto-sans-sc",
+  "name": "Noto Sans SC",
+  "original": "Noto Sans SC",
+  "authors": "Google / Adobe (Noto CJK)",
+  "license": "OFL-1.1",
+  "scripts": [
+    "simplified-chinese"
+  ],
+  "reservedName": true,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt"
+}

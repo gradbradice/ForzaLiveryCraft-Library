@@ -1,0 +1,16 @@
+{
+  "id": "noto-serif-jp",
+  "name": "Noto Serif JP",
+  "original": "Noto Serif JP",
+  "authors": "Google",
+  "license": "OFL-1.1",
+  "scripts": [
+    "japanese"
+  ],
+  "reservedName": false,
+  "upright": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifjp/NotoSerifJP%5Bwght%5D.ttf",
+    "sha256": "2fd527ba12b6a44ec30d796d633360da0aeba6c5d4af1304ce12bb4dc15a7dfc"
+  },
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifjp/OFL.txt"
+}

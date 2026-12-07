@@ -1,0 +1,7 @@
+﻿work/
+dist/
+bin/
+obj/
+*.user
+.vs/
+*.lcfont
